@@ -1,0 +1,23 @@
+# MS Office / PowerPoint / Word Temp Files
+~$*
+.tmp
+
+# Maven / Java Build Directories
+**/target/
+**/bin/
+
+# IDE Settings
+**/.idea/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+**/.apt_generated
+**/*.iws
+**/*.iml
+**/*.ipr
+**/.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
